@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Artigo completo sobre Computação Quântica — Wikipedia Moderno">
+  <title>Computação Quântica — Wikipedia Moderno</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link" aria-label="Wikipedia Moderno — Página Principal">
+      <div class="logo-icon" aria-hidden="true"><span class="logo-letter">W</span></div>
+      <div class="logo-text">
+        <span class="logo-title">Wikipedia</span>
+        <span class="logo-subtitle">A enciclopédia livre</span>
+      </div>
+    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <ul role="list">
+        <li><a href="index.html">Página Principal</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="discussao.html">Discussão</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="header-search">
+        <form role="search" action="busca.html" method="get">
+          <label for="search-input" class="sr-only">Buscar na Wikipedia</label>
+          <input type="search" id="search-input" name="q" placeholder="Buscar artigos…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </form>
+      </div>
+      <a href="login.html" class="btn-login">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Entrar
+      </a>
+    </div>
+  </div>
+  <div class="header-bar" role="presentation" aria-hidden="true"></div>
+</header>
+
+<div class="page-wrapper">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Navegação lateral">
+    <nav aria-label="Categorias e navegação">
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Explorar</h2>
+        <ul role="list">
+          <li><a href="index.html">Página Principal</a></li>
+          <li><a href="#">Conteúdo destacado</a></li>
+          <li><a href="artigo-ia.html">Artigo aleatório</a></li>
+          <li><a href="#">Portal da Comunidade</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Este Artigo</h2>
+        <ul role="list">
+          <li><a href="artigo-quantica.html" aria-current="page">Artigo</a></li>
+          <li><a href="discussao.html">Discussão</a></li>
+          <li><a href="#">Editar</a></li>
+          <li><a href="#">Histórico</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Artigos Relacionados</h2>
+        <ul role="list">
+          <li><a href="artigo-ia.html">Inteligência Artificial</a></li>
+          <li><a href="#">Mecânica Quântica</a></li>
+          <li><a href="#">Criptografia Quântica</a></li>
+          <li><a href="#">Algoritmo de Shor</a></li>
+          <li><a href="#">Algoritmo de Grover</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Ferramentas</h2>
+        <ul role="list">
+          <li><a href="#">Páginas afluentes</a></li>
+          <li><a href="#">Enviar ficheiro</a></li>
+          <li><a href="#">Páginas especiais</a></li>
+          <li><a href="#">Link permanente</a></li>
+          <li><a href="#">Citar esta página</a></li>
+        </ul>
+      </section>
+    </nav>
+  </aside>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main-content" id="main-content" tabindex="-1">
+    <article aria-labelledby="article-title">
+
+      <header class="article-header">
+        <nav class="article-breadcrumb" aria-label="Localização no site">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true"> › </span>
+          <span>Ciências</span>
+          <span aria-hidden="true"> › </span>
+          <span>Física</span>
+          <span aria-hidden="true"> › </span>
+          <span aria-current="page">Computação Quântica</span>
+        </nav>
+
+        <h1 id="article-title" class="article-title">Computação Quântica</h1>
+
+        <p class="article-lead">
+          <strong>Computação quântica</strong> é um tipo de computação que aproveita os fenômenos da
+          <a href="#">mecânica quântica</a> — como <em>superposição</em>, <em>entrelaçamento</em> e
+          <em>interferência quântica</em> — para processar informações de formas radicalmente diferentes
+          dos computadores clássicos. Em vez de <abbr title="Binary Digit">bits</abbr> tradicionais,
+          que representam 0 ou 1, os computadores quânticos utilizam <strong>qubits</strong>, que podem
+          existir em múltiplos estados simultaneamente.
+        </p>
+
+        <div class="article-meta" aria-label="Metadados do artigo">
+          <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Última edição: <time datetime="2026-03-19">19 mar 2026</time>
+          </span>
+          <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            197 editores
+          </span>
+          <span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            2,7M visualizações/mês
+          </span>
+        </div>
+
+        <div class="article-notice" role="note" aria-label="Nota de desambiguação">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <p>Este artigo trata da computação quântica como campo da ciência da computação. Para a física subjacente, veja <a href="#">Mecânica Quântica</a>.</p>
+        </div>
+      </header>
+
+      <!-- INFOBOX -->
+      <aside class="infobox" aria-label="Informações rápidas sobre Computação Quântica">
+        <div class="infobox-header">
+          <h2>Computação Quântica</h2>
+          <p class="infobox-subhead">Visão geral do campo</p>
+        </div>
+        <figure class="infobox-image">
+          <div class="infobox-img-placeholder" role="img" aria-label="Diagrama de circuito quântico com qubits e portas lógicas">
+            <!-- Quantum circuit SVG illustration -->
+            <svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Qubit wires -->
+              <line x1="10" y1="35" x2="190" y2="35" stroke="var(--border)" stroke-width="1.5"/>
+              <line x1="10" y1="70" x2="190" y2="70" stroke="var(--border)" stroke-width="1.5"/>
+              <line x1="10" y1="105" x2="190" y2="105" stroke="var(--border)" stroke-width="1.5"/>
+
+              <!-- Qubit labels |0⟩ -->
+              <text x="10" y="30" font-size="9" fill="var(--text-3)" font-family="monospace">|0⟩</text>
+              <text x="10" y="65" font-size="9" fill="var(--text-3)" font-family="monospace">|0⟩</text>
+              <text x="10" y="100" font-size="9" fill="var(--text-3)" font-family="monospace">|0⟩</text>
+
+              <!-- Hadamard gates -->
+              <rect x="40" y="25" width="20" height="20" rx="3" fill="var(--accent)" opacity="0.9"/>
+              <text x="50" y="39" font-size="9" fill="white" text-anchor="middle" font-family="monospace" font-weight="bold">H</text>
+
+              <rect x="40" y="60" width="20" height="20" rx="3" fill="var(--accent)" opacity="0.9"/>
+              <text x="50" y="74" font-size="9" fill="white" text-anchor="middle" font-family="monospace" font-weight="bold">H</text>
+
+              <!-- CNOT gate -->
+              <circle cx="90" cy="35" r="7" fill="var(--accent-2)" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="90" y1="35" x2="90" y2="70" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="90" cy="70" r="9" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="81" y1="70" x2="99" y2="70" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="90" y1="61" x2="90" y2="79" stroke="var(--accent)" stroke-width="1.5"/>
+
+              <!-- T gate -->
+              <rect x="120" y="60" width="20" height="20" rx="3" fill="var(--accent-warm)" opacity="0.85"/>
+              <text x="130" y="74" font-size="9" fill="white" text-anchor="middle" font-family="monospace" font-weight="bold">T</text>
+
+              <!-- Toffoli / CCNOT -->
+              <circle cx="155" cy="35" r="5" fill="var(--accent-2)" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="155" cy="70" r="5" fill="var(--accent-2)" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="155" y1="35" x2="155" y2="105" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="155" cy="105" r="9" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="146" y1="105" x2="164" y2="105" stroke="var(--accent)" stroke-width="1.5"/>
+              <line x1="155" y1="96" x2="155" y2="114" stroke="var(--accent)" stroke-width="1.5"/>
+
+              <!-- Measurement symbols -->
+              <rect x="173" y="25" width="16" height="20" rx="2" fill="none" stroke="var(--accent-3)" stroke-width="1.5"/>
+              <path d="M175 41 Q181 29 187 41" stroke="var(--accent-3)" stroke-width="1" fill="none"/>
+              <line x1="181" y1="41" x2="181" y2="33" stroke="var(--accent-3)" stroke-width="1"/>
+
+              <rect x="173" y="60" width="16" height="20" rx="2" fill="none" stroke="var(--accent-3)" stroke-width="1.5"/>
+              <path d="M175 76 Q181 64 187 76" stroke="var(--accent-3)" stroke-width="1" fill="none"/>
+              <line x1="181" y1="76" x2="181" y2="68" stroke="var(--accent-3)" stroke-width="1"/>
+
+              <rect x="173" y="95" width="16" height="20" rx="2" fill="none" stroke="var(--accent-3)" stroke-width="1.5"/>
+              <path d="M175 111 Q181 99 187 111" stroke="var(--accent-3)" stroke-width="1" fill="none"/>
+              <line x1="181" y1="111" x2="181" y2="103" stroke="var(--accent-3)" stroke-width="1"/>
+            </svg>
+          </div>
+          <figcaption>Circuito quântico com portas Hadamard (H), CNOT, T e medições em três qubits.</figcaption>
+        </figure>
+        <dl class="infobox-data">
+          <div class="infobox-row">
+            <dt>Ýrea</dt>
+            <dd>Física e Ciência da Computação</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Conceito</dt>
+            <dd>1980 (Richard Feynman e Yuri Manin)</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Pioneiros</dt>
+            <dd>Feynman, Shor, Grover, Deutsch, Bennett</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Unidade básica</dt>
+            <dd>Qubit (quantum bit)</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Aplicações</dt>
+            <dd>Criptografia, Simulação, Otimização, IA</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Empresas líderes</dt>
+            <dd>IBM, Google, IonQ, Quantinuum, Microsoft</dd>
+          </div>
+        </dl>
+      </aside>
+
+      <!-- SEÇÃO 1: FUNDAMENTOS -->
+      <section id="fundamentos" aria-labelledby="sec-fundamentos">
+        <h2 id="sec-fundamentos">Fundamentos Quânticos</h2>
+        <p>
+          A computação quântica baseia-se em princípios da <a href="#">mecânica quântica</a> — a teoria física que descreve o comportamento da matéria e da energia em escalas atômicas e subatômicas. Diferentemente dos computadores clássicos, que manipulam bits determinísticos (0 ou 1), os computadores quânticos exploram três fenômenos fundamentais para realizar cálculos.
+        </p>
+
+        <h3 id="superposicao">Superposição</h3>
+        <p>
+          Um <strong>qubit</strong> pode existir simultaneamente em qualquer combinação dos estados <em>|0⟩</em> e <em>|1⟩</em> até que seja medido — momento em que colapsa para um dos dois estados. Esse fenômeno, chamado <strong>superposição</strong>, permite que um computador quântico processe exponencialmente mais informações por unidade de tempo do que um computador clássico equivalente.
+        </p>
+        <p>
+          Um registrador com <em>n</em> qubits em superposição pode representar 2<sup>n</sup> estados simultaneamente. Com apenas 300 qubits perfeitos, seria possível representar mais estados do que há átomos no universo observável — um ponto de referência que ilustra o poder computacional potencial da tecnologia.
+        </p>
+
+        <h3 id="entrelaçamento">Entrelaçamento Quântico</h3>
+        <p>
+          Quando dois qubits são <strong>entrelaçados</strong>, o estado de um afeta instantaneamente o estado do outro, independentemente da distância física entre eles — fenômeno que <a href="#">Albert Einstein</a> famosamente chamou de <q lang="de"><em>spukhafte Fernwirkung</em></q> (ação fantasmagórica à distância). O entrelaçamento é um recurso computacional fundamental que não tem equivalente clássico e permite coordenação entre qubits de forma eficiente.
+        </p>
+
+        <h3 id="interferencia">Interferência Quântica</h3>
+        <p>
+          Algoritmos quânticos utilizam a <strong>interferência quântica</strong> para amplificar os caminhos computacionais que levam a respostas corretas e cancelar os que levam a respostas erradas. É esse mecanismo que confere vantagem prática aos algoritmos quânticos sobre seus equivalentes clássicos — sem interferência, a superposição por si só não forneceria ganhos computacionais.
+        </p>
+      </section>
+
+      <!-- SEÇÃO 2: HARDWARE -->
+      <section id="hardware" aria-labelledby="sec-hardware">
+        <h2 id="sec-hardware">Arquiteturas de Hardware</h2>
+        <p>
+          Diferentes abordagens tecnológicas são pesquisadas para a construção física de qubits. Cada uma apresenta vantagens e desafios distintos em termos de coerência, escalabilidade e temperatura de operação.
+        </p>
+
+        <figure class="table-figure" role="region" aria-label="Comparativo de tecnologias de qubits">
+          <figcaption>Principais tecnologias de implementação de qubits e suas características</figcaption>
+          <div class="table-scroll" tabindex="0" aria-label="Tabela de tecnologias de qubits, deslize para ver toda a tabela">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Tecnologia</th>
+                  <th scope="col">Princípio Físico</th>
+                  <th scope="col">Temperatura</th>
+                  <th scope="col">Coerência</th>
+                  <th scope="col">Empresas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Supercondutor</td>
+                  <td>Circuitos supercondutores de Josephson</td>
+                  <td>~15 mK</td>
+                  <td>~100 µs</td>
+                  <td>Google, IBM, Rigetti</td>
+                </tr>
+                <tr>
+                  <td>Ýon Aprisionado</td>
+                  <td>Estados internos de íons em armadilhas eletromagnéticas</td>
+                  <td>Temperatura ambiente</td>
+                  <td>Minutos a horas</td>
+                  <td>IonQ, Quantinuum, AQT</td>
+                </tr>
+                <tr>
+                  <td>Fótons</td>
+                  <td>Polarização ou caminho de fótons individuais</td>
+                  <td>Temperatura ambiente</td>
+                  <td>Muito curta</td>
+                  <td>PsiQuantum, Xanadu</td>
+                </tr>
+                <tr>
+                  <td>Spin de Elétron</td>
+                  <td>Spin de elétrons em pontos quânticos semicondutores</td>
+                  <td>~100 mK</td>
+                  <td>~1 ms</td>
+                  <td>Intel, QuTech</td>
+                </tr>
+                <tr>
+                  <td>Qubit Topológico</td>
+                  <td>Férmions de Majorana em materiais topológicos</td>
+                  <td>&lt;1 K</td>
+                  <td>Teoricamente muito alta</td>
+                  <td>Microsoft</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+
+        <h3 id="era-nisq">A Era NISQ</h3>
+        <p>
+          Os computadores quânticos atuais são chamados de dispositivos <abbr title="Noisy Intermediate-Scale Quantum">NISQ</abbr> — quânticos de escala intermediária e ruidosos. Eles possuem dezenas a milhares de qubits físicos, mas sofrem com <strong>decoerência</strong> e <strong>erros de porta</strong>, limitando profundamente os circuitos que podem ser executados com fidelidade. O <em>quantum advantage</em> prático para problemas industriais ainda é uma fronteira em aberto.
+        </p>
+        <p>
+          Em <time datetime="2019">2019</time>, o processador <em>Sycamore</em> do Google, com 53 qubits, realizou em 200 segundos um cálculo que — segundo a equipe — levaria 10.000 anos no supercomputador Summit da época. A afirmação de <q>supremacia quântica</q> foi contestada pela <abbr title="International Business Machines">IBM</abbr>, que estimou que o Summit completaria a tarefa em 2,5 dias com técnicas clássicas otimizadas.
+        </p>
+      </section>
+
+      <!-- SEÇÃO 3: ALGORITMOS -->
+      <section id="algoritmos" aria-labelledby="sec-algoritmos">
+        <h2 id="sec-algoritmos">Algoritmos Quânticos</h2>
+        <p>
+          Para que um computador quântico ofereça vantagem sobre o clássico, é necessário desenvolver <strong>algoritmos quânticos</strong> — sequências de operações sobre qubits que exploram superposição, entrelaçamento e interferência. Os mais importantes descobertos até hoje são:
+        </p>
+
+        <ul class="styled-list">
+          <li>
+            <strong><a href="#">Algoritmo de Shor</a> (1994):</strong> fatora números inteiros em tempo polinomial, enquanto o melhor algoritmo clássico conhecido é subexponencial. Tem implicações diretas para a segurança de sistemas criptográficos como o <abbr title="Rivest–Shamir–Adleman">RSA</abbr>.
+          </li>
+          <li>
+            <strong><a href="#">Algoritmo de Grover</a> (1996):</strong> busca em um banco de dados não estruturado com N entradas em O(√N) operações, contra O(N) classicamente. Proporciona aceleração quadrática — provadamente ótima para buscas não estruturadas.
+          </li>
+          <li>
+            <strong><a href="#">Algoritmo HHL</a> (2009):</strong> resolve sistemas de equações lineares esparsas exponencialmente mais rápido do que métodos clássicos, com aplicações em aprendizado de máquina e simulação de fluidos.
+          </li>
+          <li>
+            <strong><a href="#">Transformada de Fourier Quântica</a>:</strong> versão quântica da <abbr title="Transformada de Fourier Rápida">FFT</abbr>, executa em tempo O(n²) contra O(n·2<sup>n</sup>) classicamente. É um componente central do Algoritmo de Shor e de muitos outros.
+          </li>
+          <li>
+            <strong><a href="#">Algoritmos Variacionais (VQE, QAOA)</a>:</strong> projetados especificamente para hardware NISQ, combinam otimização clássica com avaliação quântica de funções de custo. Têm aplicações em química quântica e otimização combinatorial.
+          </li>
+        </ul>
+      </section>
+
+      <!-- SEÇÃO 4: APLICAÇÕES -->
+      <section id="aplicacoes" aria-labelledby="sec-aplicacoes">
+        <h2 id="sec-aplicacoes">Aplicações e Impacto</h2>
+
+        <h3 id="criptografia">Criptografia e Segurança</h3>
+        <p>
+          O <a href="#">algoritmo de Shor</a> pode, em princípio, quebrar sistemas de criptografia de chave pública amplamente usados hoje — como <abbr title="Rivest–Shamir–Adleman">RSA</abbr> e <abbr title="Elliptic Curve Cryptography">ECC</abbr> — ao fatorar eficientemente os números que os sustentam. Em resposta, o <a href="#">NIST</a> americano conduziu um processo de padronização de <strong>criptografia pós-quântica</strong>, concluído em <time datetime="2024">2024</time>, selecionando quatro algoritmos resistentes a ataques quânticos.
+        </p>
+
+        <h3 id="simulacao">Simulação de Moléculas</h3>
+        <p>
+          Uma das aplicações mais promissoras é a simulação de sistemas quânticos — moléculas e materiais — que são intratáveis para computadores clássicos. Isso pode acelerar radicalmente a descoberta de novos medicamentos, materiais supercondutores em temperatura ambiente e fertilizantes mais eficientes (catálise do nitrogênio), com potencial impacto na segurança alimentar global.
+        </p>
+
+        <blockquote cite="#">
+          <p>
+            Se você pensa que entende a mecânica quântica, você não entende a mecânica quântica.
+          </p>
+          <footer>— <cite>Richard P. Feynman</cite>, físico e pioneiro da computação quântica</footer>
+        </blockquote>
+
+        <h3 id="otimizacao">Otimização e Logística</h3>
+        <p>
+          Problemas de otimização combinatorial — como roteamento de veículos, alocação de portfólios financeiros, agendamento de produção e design de redes — são candidatos naturais para aceleração quântica por meio de algoritmos como o <abbr title="Quantum Approximate Optimization Algorithm">QAOA</abbr>. Empresas do setor aeroespacial, logístico e financeiro já conduzem experimentos de prova de conceito com hardware atual.
+        </p>
+      </section>
+
+      <!-- SEÇÃO 5: ESTADO ATUAL -->
+      <section id="estado-atual" aria-labelledby="sec-estado-atual">
+        <h2 id="sec-estado-atual">Estado Atual da Pesquisa</h2>
+        <p>
+          O campo avança rapidamente, com marcos regulares sendo atingidos. Em <time datetime="2023">2023</time>, a IBM lançou o processador <em>Condor</em> com 1.121 qubits supercondutores. Em <time datetime="2024">2024</time>, o processador <em>Willow</em> do Google demonstrou redução exponencial de erros com o aumento do número de qubits — um marco importante em direção à <strong>correção de erros quânticos</strong> tolerante a falhas.
+        </p>
+        <p>
+          Em <time datetime="2025">2025</time>, a Microsoft anunciou a demonstração de qubits topológicos baseados em férmions de Majorana, uma arquitetura que promete naturalmente maior resistência à decoerência. O campo aguarda com expectativa a chegada do <strong>quantum advantage</strong> prático — a demonstração de aceleração significativa em um problema de interesse industrial real sobre as melhores alternativas clássicas.
+        </p>
+
+        <h3 id="correc-erros">Correção de Erros Quânticos</h3>
+        <p>
+          A principal barreira técnica para computação quântica tolerante a falhas é a implementação eficiente de <strong>correção de erros quânticos</strong> (<abbr title="Quantum Error Correction">QEC</abbr>). Esquemas como o <em>código de superfície</em> requerem centenas ou milhares de qubits físicos para codificar um único <em>qubit lógico</em> livre de erros — exigindo dispositivos com milhões de qubits físicos de alta qualidade para aplicações práticas de escala industrial.
+        </p>
+      </section>
+
+      <!-- SEÇÃO 6: CONTEXTO GLOBAL -->
+      <section id="corrida-quantica" aria-labelledby="sec-corrida">
+        <h2 id="sec-corrida">A Corrida Quântica Global</h2>
+        <p>
+          A computação quântica tornou-se objeto de investimentos estratégicos nacionais em todo o mundo. Os governos reconhecem seu potencial para segurança nacional, vantagem econômica e liderança tecnológica de longo prazo. Os principais programas nacionais incluem:
+        </p>
+        <ul class="styled-list">
+          <li><strong>Estados Unidos:</strong> o <em>National Quantum Initiative Act</em> (2018) destinou mais de US$ 1,8 bilhão para pesquisa quântica. DARPA, NSF, DOE e NIST coordenam programas em universidades, laboratórios nacionais e empresas privadas.</li>
+          <li><strong>China:</strong> investimentos estimados em mais de US$ 15 bilhões em quantum. O laboratório de Hefei construiu o maior campus de computação quântica do mundo e demonstrou avanços em comunicação quântica e distribuição de chaves.</li>
+          <li><strong>União Europeia:</strong> o <em>Quantum Flagship</em> comprometeu €1 bilhão para uma década de pesquisa. Países como Holanda, Alemanha e Finlândia possuem centros de excelência reconhecidos globalmente.</li>
+          <li><strong>Brasil:</strong> o <em>Programa Brasileiro de Ciência Quântica</em> (2023) alocou R$ 534 milhões para pesquisa quântica, com foco em comunicação quântica, sensores e formação de capital humano qualificado.</li>
+        </ul>
+      </section>
+
+      <!-- SEÇÃO 7: PERSPECTIVAS -->
+      <section id="perspectivas" aria-labelledby="sec-perspectivas">
+        <h2 id="sec-perspectivas">Perspectivas e Desafios</h2>
+        <p>
+          Os otimistas projetam que computadores quânticos tolerantes a falhas transformarão setores inteiros nas décadas de 2030 e 2040, desde a descoberta de medicamentos e materiais até a criptografia e a otimização logística global. Os mais cautelosos destacam que os desafios de engenharia são imensos e que a cronologia real pode ser muito mais longa do que as projeções entusiasmadas sugerem.
+        </p>
+        <p>
+          O consenso técnico aponta que a interseção de computação quântica com <a href="artigo-ia.html">inteligência artificial</a> — o chamado <strong>quantum machine learning</strong> — representa tanto uma das aplicações mais promissoras quanto uma das mais incertas do campo, com debates ativos sobre se há vantagens quânticas genuínas em tarefas práticas de aprendizado de máquina.
+        </p>
+      </section>
+
+      <!-- REFERÊNCIAS -->
+      <section id="referencias" aria-labelledby="sec-referencias">
+        <h2 id="sec-referencias">Referências</h2>
+        <ol class="references-list">
+          <li id="ref-1">
+            <cite>Nielsen, Michael A.; Chuang, Isaac L.</cite> (2010).
+            <em>Quantum Computation and Quantum Information</em> (10ª ed.). Cambridge University Press.
+            <a href="#" aria-label="Voltar para referência 1">↑</a>
+          </li>
+          <li id="ref-2">
+            <cite>Shor, Peter W.</cite> (1994). "Algorithms for quantum computation: discrete logarithms and factoring".
+            <em>Proceedings 35th Annual Symposium on Foundations of Computer Science</em>. IEEE: 124–134.
+            <a href="#" aria-label="Voltar para referência 2">↑</a>
+          </li>
+          <li id="ref-3">
+            <cite>Grover, Lov K.</cite> (1996). "A fast quantum mechanical algorithm for database search".
+            <em>Proceedings of the 28th Annual ACM Symposium on Theory of Computing</em>: 212–219.
+            <a href="#" aria-label="Voltar para referência 3">↑</a>
+          </li>
+          <li id="ref-4">
+            <cite>Arute, F. et al.</cite> (2019). "Quantum supremacy using a programmable superconducting processor".
+            <em>Nature</em>. 574: 505–510.
+            <a href="#" aria-label="Voltar para referência 4">↑</a>
+          </li>
+          <li id="ref-5">
+            <cite>Google Quantum AI</cite> (2024). "Quantum error correction below the surface code threshold".
+            <em>Nature</em>. 638: 920–926.
+            <a href="#" aria-label="Voltar para referência 5">↑</a>
+          </li>
+          <li id="ref-6">
+            <cite>Preskill, John</cite> (2018). "Quantum Computing in the NISQ Era and Beyond".
+            <em>Quantum</em>. 2: 79.
+            <a href="#" aria-label="Voltar para referência 6">↑</a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- VER TAMBÉM -->
+      <section id="ver-tambem" aria-labelledby="sec-ver-tambem">
+        <h2 id="sec-ver-tambem">Ver também</h2>
+        <ul class="see-also-list" role="list">
+          <li><a href="artigo-ia.html">Inteligência Artificial</a></li>
+          <li><a href="#">Mecânica Quântica</a></li>
+          <li><a href="#">Criptografia Pós-Quântica</a></li>
+          <li><a href="#">Algoritmo de Shor</a></li>
+          <li><a href="#">Algoritmo de Grover</a></li>
+          <li><a href="#">Correção de Erros Quânticos</a></li>
+          <li><a href="#">Supremacia Quântica</a></li>
+          <li><a href="#">Richard Feynman</a></li>
+          <li><a href="#">Entrelaçamento Quântico</a></li>
+          <li><a href="#">Quantum Machine Learning</a></li>
+        </ul>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- SUMÝRIO LATERAL -->
+  <aside class="anchors" aria-label="Ýndice do artigo">
+    <nav class="anchors-inner" aria-label="Sumário do artigo">
+      <h2 class="anchors-title">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/>
+          <line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/>
+          <line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+        </svg>
+        Neste Artigo
+      </h2>
+      <ol class="anchors-list" role="list">
+        <li>
+          <a href="#fundamentos">Fundamentos Quânticos</a>
+          <ol>
+            <li><a href="#superposicao">Superposição</a></li>
+            <li><a href="#entrelaçamento">Entrelaçamento</a></li>
+            <li><a href="#interferencia">Interferência</a></li>
+          </ol>
+        </li>
+        <li>
+          <a href="#hardware">Arquiteturas de Hardware</a>
+          <ol>
+            <li><a href="#era-nisq">A Era NISQ</a></li>
+          </ol>
+        </li>
+        <li>
+          <a href="#algoritmos">Algoritmos Quânticos</a>
+        </li>
+        <li>
+          <a href="#aplicacoes">Aplicações e Impacto</a>
+          <ol>
+            <li><a href="#criptografia">Criptografia</a></li>
+            <li><a href="#simulacao">Simulação</a></li>
+            <li><a href="#otimizacao">Otimização</a></li>
+          </ol>
+        </li>
+        <li>
+          <a href="#estado-atual">Estado Atual</a>
+          <ol>
+            <li><a href="#correc-erros">Correção de Erros</a></li>
+          </ol>
+        </li>
+        <li><a href="#corrida-quantica">A Corrida Quântica Global</a></li>
+        <li><a href="#perspectivas">Perspectivas e Desafios</a></li>
+        <li><a href="#referencias">Referências</a></li>
+        <li><a href="#ver-tambem">Ver também</a></li>
+      </ol>
+    </nav>
+  </aside>
+
+</div><!-- /page-wrapper -->
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-logo" aria-hidden="true">W</div>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <ul role="list">
+        <li><a href="#">Política de privacidade</a></li>
+        <li><a href="#">Sobre a Wikipedia</a></li>
+        <li><a href="#">Avisos gerais</a></li>
+        <li><a href="#">Código de conduta</a></li>
+        <li><a href="#">Programadores</a></li>
+        <li><a href="#">Estatísticas</a></li>
+        <li><a href="#">Declaração de cookies</a></li>
+      </ul>
+    </nav>
+    <p class="footer-copy">
+      O texto está disponível sob a
+      <a href="#" rel="license">Licença Creative Commons Atribuição-CompartilhaIgual 4.0</a>;
+      podem se aplicar termos adicionais.
+    </p>
+  </div>
+</footer>
+
+<a href="#main-content" class="back-to-top" aria-label="Voltar ao início do artigo">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</a>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wikipedia Moderno — A enciclopédia livre com layout renovado">
+  <title>Wikipedia Moderno — Página Principal</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <div class="logo-area">
+      <a href="index.html" class="logo-link" aria-label="Wikipedia Moderno — Página Principal">
+        <div class="logo-icon" aria-hidden="true"><span class="logo-letter">W</span></div>
+        <div class="logo-text">
+          <span class="logo-title">Wikipedia</span>
+          <span class="logo-subtitle">A enciclopédia livre</span>
+        </div>
+      </a>
+    </div>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <ul role="list">
+        <li><a href="index.html" aria-current="page">Página Principal</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="discussao.html">Discussão</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="header-search">
+        <form role="search" action="busca.html" method="get">
+          <label for="search-input" class="sr-only">Buscar na Wikipedia</label>
+          <input type="search" id="search-input" name="q" placeholder="Buscar artigos…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </form>
+      </div>
+      <a href="login.html" class="btn-login" aria-label="Entrar na conta">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Entrar
+      </a>
+    </div>
+  </div>
+  <div class="header-bar" role="presentation" aria-hidden="true"></div>
+</header>
+
+<div class="page-wrapper page-wrapper--wide">
+
+  <aside class="sidebar" aria-label="Navegação lateral">
+    <nav aria-label="Seções do site">
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Explorar</h2>
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Página Principal</a></li>
+          <li><a href="#">Conteúdo destacado</a></li>
+          <li><a href="artigo-ia.html">Artigo aleatório</a></li>
+          <li><a href="#">Portal da Comunidade</a></li>
+          <li><a href="#">Mudanças recentes</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Contribuir</h2>
+        <ul role="list">
+          <li><a href="#">Ajuda</a></li>
+          <li><a href="#">Página de testes</a></li>
+          <li><a href="login.html">Criar uma conta</a></li>
+          <li><a href="login.html">Entrar</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Artigos em Destaque</h2>
+        <ul role="list">
+          <li><a href="artigo-ia.html">Inteligência Artificial</a></li>
+          <li><a href="artigo-quantica.html">Computação Quântica</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Idiomas</h2>
+        <ul role="list">
+          <li><a href="#" hreflang="en">English</a></li>
+          <li><a href="#" hreflang="es">Español</a></li>
+          <li><a href="#" hreflang="fr">Français</a></li>
+          <li><a href="#" hreflang="de">Deutsch</a></li>
+          <li><a href="#" hreflang="ja">日本語</a></li>
+        </ul>
+      </section>
+    </nav>
+  </aside>
+
+  <main class="main-content" id="main-content" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="home-hero" aria-label="Bem-vindo à Wikipedia Moderno">
+      <h1>Bem-vindo à Wikipedia<br>com um layout melhor 🌿</h1>
+      <p>A enciclopédia de conteúdo livre que qualquer pessoa pode editar. Mais de 6,8 milhões de artigos em português.</p>
+      <div class="home-hero-search" role="search">
+        <label for="hero-search" class="sr-only">Buscar artigos</label>
+        <input type="search" id="hero-search" placeholder="O que você quer aprender hoje?" autocomplete="off">
+        <button type="button" onclick="window.location.href='busca.html'">Buscar</button>
+      </div>
+      <div class="home-stats" aria-label="Estatísticas da enciclopédia">
+        <div class="home-stat">
+          <span class="home-stat-number">6,8M</span>
+          <span class="home-stat-label">Artigos</span>
+        </div>
+        <div class="home-stat">
+          <span class="home-stat-number">280+</span>
+          <span class="home-stat-label">Idiomas</span>
+        </div>
+        <div class="home-stat">
+          <span class="home-stat-number">43M</span>
+          <span class="home-stat-label">Editores</span>
+        </div>
+        <div class="home-stat">
+          <span class="home-stat-number">1,8B</span>
+          <span class="home-stat-label">Edições</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artigo do dia -->
+    <section aria-labelledby="aod-title">
+      <h2 class="home-section-title" id="aod-title">Artigo em Destaque</h2>
+      <div class="article-of-day">
+        <div>
+          <p class="article-of-day-tag">⭐ Artigo do dia — 21 de março de 2026</p>
+          <h2>Inteligência Artificial</h2>
+          <p>A inteligência artificial (IA) é a inteligência demonstrada por máquinas, em contraste com a inteligência natural exibida por seres humanos. Pesquisadores definem o campo como o estudo de agentes inteligentes — qualquer sistema que percebe seu ambiente e age para maximizar suas chances de atingir seus objetivos.</p>
+          <p>Desde a fundação do campo na Conferência de Dartmouth em 1956, a IA passou por ciclos de otimismo e decepção, mas nas últimas décadas, com o advento do <em>deep learning</em>, transformou-se em uma das tecnologias mais impactantes da humanidade.</p>
+          <a href="artigo-ia.html" class="read-more" aria-label="Ler artigo completo sobre Inteligência Artificial">
+            Ler artigo completo
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="article-of-day-img" role="img" aria-label="Ícone de Inteligência Artificial" aria-hidden="true">🤖</div>
+      </div>
+    </section>
+
+    <!-- Artigos em destaque -->
+    <section aria-labelledby="featured-title">
+      <h2 class="home-section-title" id="featured-title">Artigos em Destaque</h2>
+      <div class="featured-grid">
+        <a href="artigo-ia.html" class="featured-card" aria-label="Ler artigo sobre Inteligência Artificial">
+          <div class="featured-card-thumb" aria-hidden="true">🤖</div>
+          <div class="featured-card-body">
+            <p class="featured-card-cat">Tecnologia</p>
+            <p class="featured-card-title">Inteligência Artificial</p>
+            <p class="featured-card-desc">O campo da IA e seus impactos na sociedade moderna.</p>
+          </div>
+        </a>
+        <a href="artigo-quantica.html" class="featured-card" aria-label="Ler artigo sobre Computação Quântica">
+          <div class="featured-card-thumb" aria-hidden="true">⚛️</div>
+          <div class="featured-card-body">
+            <p class="featured-card-cat">Ciências · Física</p>
+            <p class="featured-card-title">Computação Quântica</p>
+            <p class="featured-card-desc">Como qubits, superposição e entrelaçamento revolucionam o processamento de dados.</p>
+          </div>
+        </a>
+        <a href="#" class="featured-card" aria-label="Ler artigo sobre Mudanças Climáticas">
+          <div class="featured-card-thumb" aria-hidden="true">🌍</div>
+          <div class="featured-card-body">
+            <p class="featured-card-cat">Meio Ambiente</p>
+            <p class="featured-card-title">Mudanças Climáticas</p>
+            <p class="featured-card-desc">O aquecimento global e seus efeitos no planeta Terra.</p>
+          </div>
+        </a>
+        <a href="#" class="featured-card" aria-label="Ler artigo sobre Genoma Humano">
+          <div class="featured-card-thumb" aria-hidden="true">🧬</div>
+          <div class="featured-card-body">
+            <p class="featured-card-cat">Biologia</p>
+            <p class="featured-card-title">Genoma Humano</p>
+            <p class="featured-card-desc">O mapeamento completo do DNA humano e suas descobertas.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Notícias e eventos -->
+    <section aria-labelledby="news-title">
+      <h2 class="home-section-title" id="news-title">Acontecimentos Recentes</h2>
+      <ul class="news-list" role="list">
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03-21">21 mar 2026</time>
+          <p>O <a href="#">Parlamento Europeu</a> aprova nova regulamentação sobre o uso de <a href="artigo-ia.html">inteligência artificial</a> em sistemas críticos de infraestrutura.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03-19">19 mar 2026</time>
+          <p>Pesquisadores da <a href="#">Universidade de São Paulo</a> publicam estudo sobre a relação entre <a href="#">biodiversidade amazônica</a> e regulação climática global.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03-17">17 mar 2026</time>
+          <p>A missão <a href="#">Artemis IV</a> da NASA confirma descoberta de depósitos de água subterrâneos na <a href="#">Lua</a>, abrindo perspectivas para colonização lunar.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03-14">14 mar 2026</time>
+          <p>Inaugurado em <a href="#">Lisboa</a> o maior arquivo digital de manuscritos medievais da Península Ibérica, com mais de 2 milhões de documentos digitalizados.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03-10">10 mar 2026</time>
+          <p><a href="#">Brasil</a> e <a href="#">Argentina</a> assinam acordo de cooperação científica para desenvolvimento conjunto de energias renováveis na América do Sul.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Categorias -->
+    <section aria-labelledby="cats-title">
+      <h2 class="home-section-title" id="cats-title">Explorar por Categoria</h2>
+      <nav class="categories-grid" aria-label="Categorias de artigos">
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de Ciências">
+          <span class="cat-icon" aria-hidden="true">🔬</span>
+          <span class="cat-name">Ciências</span>
+          <span class="cat-count">142.000 artigos</span>
+        </a>
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de Tecnologia">
+          <span class="cat-icon" aria-hidden="true">💻</span>
+          <span class="cat-name">Tecnologia</span>
+          <span class="cat-count">98.500 artigos</span>
+        </a>
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de História">
+          <span class="cat-icon" aria-hidden="true">📜</span>
+          <span class="cat-name">História</span>
+          <span class="cat-count">215.000 artigos</span>
+        </a>
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de Geografia">
+          <span class="cat-icon" aria-hidden="true">🗺️</span>
+          <span class="cat-name">Geografia</span>
+          <span class="cat-count">183.000 artigos</span>
+        </a>
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de Arte e Cultura">
+          <span class="cat-icon" aria-hidden="true">🎨</span>
+          <span class="cat-name">Arte e Cultura</span>
+          <span class="cat-count">76.000 artigos</span>
+        </a>
+        <a href="busca.html" class="cat-card" aria-label="Explorar artigos de Medicina">
+          <span class="cat-icon" aria-hidden="true">⚕️</span>
+          <span class="cat-name">Medicina</span>
+          <span class="cat-count">124.000 artigos</span>
+        </a>
+      </nav>
+    </section>
+
+  </main>
+</div>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-logo" aria-hidden="true">W</div>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <ul role="list">
+        <li><a href="#">Política de privacidade</a></li>
+        <li><a href="#">Sobre a Wikipedia</a></li>
+        <li><a href="#">Avisos gerais</a></li>
+        <li><a href="#">Código de conduta</a></li>
+        <li><a href="#">Programadores</a></li>
+        <li><a href="#">Estatísticas</a></li>
+        <li><a href="#">Declaração de cookies</a></li>
+      </ul>
+    </nav>
+    <p class="footer-copy">
+      O texto está disponível sob a <a href="#" rel="license">Licença Creative Commons Atribuição-CompartilhaIgual 4.0</a>;
+      podem se aplicar termos adicionais. Wikipedia® é uma marca registrada da Wikimedia Foundation, Inc.
+    </p>
+  </div>
+</footer>
+
+<a href="#main-content" class="back-to-top" aria-label="Voltar ao topo">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</a>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resultados de busca — Wikipedia Moderno">
+  <title>Busca — Wikipedia Moderno</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link" aria-label="Wikipedia Moderno — Página Principal">
+      <div class="logo-icon" aria-hidden="true"><span class="logo-letter">W</span></div>
+      <div class="logo-text">
+        <span class="logo-title">Wikipedia</span>
+        <span class="logo-subtitle">A enciclopédia livre</span>
+      </div>
+    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <ul role="list">
+        <li><a href="index.html">Página Principal</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="busca.html" aria-current="page">Busca</a></li>
+        <li><a href="discussao.html">Discussão</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="header-search">
+        <form role="search" action="busca.html" method="get">
+          <label for="search-input" class="sr-only">Buscar na Wikipedia</label>
+          <input type="search" id="search-input" name="q" placeholder="Buscar artigos…" autocomplete="off" value="inteligência artificial">
+          <button type="submit" aria-label="Buscar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </form>
+      </div>
+      <a href="login.html" class="btn-login">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Entrar
+      </a>
+    </div>
+  </div>
+  <div class="header-bar" role="presentation" aria-hidden="true"></div>
+</header>
+
+<div class="page-wrapper page-wrapper--wide">
+
+  <aside class="sidebar" aria-label="Navegação lateral">
+    <nav>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Explorar</h2>
+        <ul role="list">
+          <li><a href="index.html">Página Principal</a></li>
+          <li><a href="#">Conteúdo destacado</a></li>
+          <li><a href="artigo-ia.html">Artigo aleatório</a></li>
+          <li><a href="#">Portal da Comunidade</a></li>
+        </ul>
+      </section>
+      <section class="sidebar-section">
+        <h2 class="sidebar-heading">Filtrar por</h2>
+        <ul role="list">
+          <li><a href="#" aria-current="page">Todos os artigos</a></li>
+          <li><a href="#">Tecnologia</a></li>
+          <li><a href="#">Ciências</a></li>
+          <li><a href="#">História</a></li>
+          <li><a href="#">Geografia</a></li>
+          <li><a href="#">Arte e Cultura</a></li>
+          <li><a href="#">Medicina</a></li>
+        </ul>
+      </section>
+    </nav>
+  </aside>
+
+  <main class="main-content" id="main-content" tabindex="-1">
+
+    <header class="search-header">
+      <h1 class="search-page-title">Resultados da busca</h1>
+      <div class="search-bar-large" role="search">
+        <label for="main-search" class="sr-only">Buscar na Wikipedia</label>
+        <input type="search" id="main-search" value="inteligência artificial" placeholder="Buscar artigos…" autocomplete="off">
+        <button type="button" aria-label="Buscar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          Buscar
+        </button>
+      </div>
+      <div class="search-filters" role="group" aria-label="Filtros de busca">
+        <button class="filter-btn active" type="button" aria-pressed="true">Todos</button>
+        <button class="filter-btn" type="button" aria-pressed="false">Tecnologia</button>
+        <button class="filter-btn" type="button" aria-pressed="false">Ciências</button>
+        <button class="filter-btn" type="button" aria-pressed="false">História</button>
+        <button class="filter-btn" type="button" aria-pressed="false">Medicina</button>
+        <button class="filter-btn" type="button" aria-pressed="false">Arte</button>
+      </div>
+    </header>
+
+    <p class="search-info" aria-live="polite">
+      Encontrados <strong>4.821 resultados</strong> para <strong>"inteligência artificial"</strong> em 0,04 segundos
+    </p>
+
+    <section class="search-results" aria-label="Resultados da busca">
+
+      <article class="result-item" aria-labelledby="res-1-title">
+        <p class="result-cat">Tecnologia · Computação</p>
+        <h2 class="result-title" id="res-1-title"><a href="artigo-ia.html">Inteligência Artificial</a></h2>
+        <p class="result-snippet">
+          <mark>Inteligência artificial</mark> (IA) é a inteligência demonstrada por máquinas, em contraste com a inteligência natural exibida por animais e humanos. Pesquisadores de IA definem o campo como o estudo dos "agentes inteligentes" — qualquer sistema que percebe seu ambiente e realiza ações que maximizam suas chances de atingir seus objetivos. A fundação do campo ocorreu em 1956 na Conferência de <mark>Dartmouth</mark>.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 18 mar 2026</span>
+          <span>👝 4,2M visualizações/mês</span>
+          <span>✝︝ 284 editores</span>
+        </div>
+      </article>
+
+      <article class="result-item" aria-labelledby="res-2-title">
+        <p class="result-cat">Tecnologia · Computação</p>
+        <h2 class="result-title" id="res-2-title"><a href="#">Machine Learning</a></h2>
+        <p class="result-snippet">
+          <mark>Machine learning</mark> (aprendizado de máquina) é um subcampo da <mark>inteligência artificial</mark> que capacita sistemas a aprenderem e melhorarem automaticamente a partir da experiência, sem serem explicitamente programados. O campo foi formalmente fundado por Arthur Samuel em 1959 e hoje representa uma das maiores frentes de pesquisa aplicada.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 15 mar 2026</span>
+          <span>👝 2,8M visualizações/mês</span>
+          <span>✝︝ 167 editores</span>
+        </div>
+      </article>
+
+      <article class="result-item" aria-labelledby="res-3-title">
+        <p class="result-cat">Tecnologia · Computação</p>
+        <h2 class="result-title" id="res-3-title"><a href="#">Deep Learning</a></h2>
+        <p class="result-snippet">
+          <mark>Deep learning</mark> (aprendizado profundo) é um método de <mark>inteligência artificial</mark> baseado em redes neurais artificiais com várias camadas de processamento. Permite que o computador aprenda representações de dados com múltiplos níveis de abstração. Desde 2012, com a AlexNet, tornou-se a abordagem dominante em visão computacional e processamento de linguagem natural.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 12 mar 2026</span>
+          <span>👝 1,9M visualizações/mês</span>
+          <span>✝︝ 93 editores</span>
+        </div>
+      </article>
+
+      <article class="result-item" aria-labelledby="res-4-title">
+        <p class="result-cat">Ciências · Tecnologia</p>
+        <h2 class="result-title" id="res-4-title"><a href="#">Ética em Inteligência Artificial</a></h2>
+        <p class="result-snippet">
+          A ética em <mark>inteligência artificial</mark> é um ramo da ética aplicada que estuda questões morais relativas ao desenvolvimento e uso de sistemas de IA. Os debates envolvem temas como viés algorítmico, privacidade de dados, accountability, impactos no mercado de trabalho e o alinhamento dos valores de sistemas autônomos com os valores humanos.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 8 mar 2026</span>
+          <span>👝 980K visualizações/mês</span>
+          <span>✝︝ 54 editores</span>
+        </div>
+      </article>
+
+      <article class="result-item" aria-labelledby="res-cq-title">
+        <p class="result-cat">Ciências · Física</p>
+        <h2 class="result-title" id="res-cq-title"><a href="artigo-quantica.html">Computação Quântica</a></h2>
+        <p class="result-snippet">
+          Computação quântica é um tipo de computação que aproveita os fenômenos da mecânica quântica — como superposição, entrelaçamento e interferência — para processar informações. Sua convergência com a <mark>inteligência artificial</mark> originou o campo do <mark>quantum machine learning</mark>, uma das fronteiras mais ativas da pesquisa contemporânea.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 19 mar 2026</span>
+          <span>👝 2,7M visualizações/mês</span>
+          <span>✝︝ 197 editores</span>
+        </div>
+      </article>
+
+      <article class="result-item" aria-labelledby="res-5-title">
+        <p class="result-cat">Pessoas · Ciência da Computação</p>
+        <h2 class="result-title" id="res-5-title"><a href="#">Alan Turing</a></h2>
+        <p class="result-snippet">
+          Alan Mathison Turing (1912–1954) foi um matemático, cientista da computação, lógico e criptoanalista britânico. É amplamente considerado o pai da ciência da computação e da <mark>inteligência artificial</mark>. Em 1950, propôs o famoso Teste de Turing como critério para determinar se uma máquina pode exibir comportamento inteligente indistinguível de um ser humano.
+        </p>
+        <div class="result-meta">
+          <span>📅 Editado em 5 mar 2026</span>
+          <span>👝 3,1M visualizações/mês</span>
+          <span>✝︝ 412 editores</span>
+        </div>
+      </article>
+
+    </section>
+
+    <nav class="search-pagination" aria-label="Paginação dos resultados">
+      <a href="#" class="page-btn" aria-label="Página anterior" aria-disabled="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </a>
+      <a href="#" class="page-btn active" aria-label="Página 1, atual" aria-current="page">1</a>
+      <a href="#" class="page-btn" aria-label="Página 2">2</a>
+      <a href="#" class="page-btn" aria-label="Página 3">3</a>
+      <span aria-hidden="true" style="color:var(--text-3); font-size:.875rem;">…</span>
+      <a href="#" class="page-btn" aria-label="Página 482">482</a>
+      <a href="#" class="page-btn" aria-label="Próxima página">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </nav>
+
+  </main>
+</div>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-logo" aria-hidden="true">W</div>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <ul role="list">
+        <li><a href="#">Política de privacidade</a></li>
+        <li><a href="#">Sobre a Wikipedia</a></li>
+        <li><a href="#">Avisos gerais</a></li>
+        <li><a href="#">Código de conduta</a></li>
+        <li><a href="#">Programadores</a></li>
+        <li><a href="#">Estatísticas</a></li>
+      </ul>
+    </nav>
+    <p class="footer-copy">O texto está disponível sob a <a href="#" rel="license">Licença Creative Commons Atribuição-CompartilhaIgual 4.0</a>.</p>
+  </div>
+</footer>
+
+<a href="#main-content" class="back-to-top" aria-label="Voltar ao topo">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</a>
+
+<script>
+  // Filtros de busca interativos
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+      this.classList.add('active');
+      this.setAttribute('aria-pressed', 'true');
+    });
+  });
+</script>
+
+</body>
+</html>

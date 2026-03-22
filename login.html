@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entrar na sua conta Wikipedia Moderno">
+  <title>Entrar — Wikipedia Moderno</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link" aria-label="Wikipedia Moderno — Página Principal">
+      <div class="logo-icon" aria-hidden="true"><span class="logo-letter">W</span></div>
+      <div class="logo-text">
+        <span class="logo-title">Wikipedia</span>
+        <span class="logo-subtitle">A enciclopédia livre</span>
+      </div>
+    </a>
+    <nav class="header-nav" aria-label="Navegação principal">
+      <ul role="list">
+        <li><a href="index.html">Página Principal</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="discussao.html">Discussão</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="header-search">
+        <form role="search" action="busca.html" method="get">
+          <label for="search-input" class="sr-only">Buscar na Wikipedia</label>
+          <input type="search" id="search-input" name="q" placeholder="Buscar artigos…" autocomplete="off">
+          <button type="submit" aria-label="Buscar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="header-bar" role="presentation" aria-hidden="true"></div>
+</header>
+
+<div class="login-wrapper" role="main">
+  <div class="login-card">
+
+    <a href="index.html" class="login-logo" aria-label="Wikipedia Moderno — Voltar à página principal">
+      <div class="login-logo-icon" aria-hidden="true"><span>W</span></div>
+      <div class="login-logo-text">
+        <span class="login-logo-title">Wikipedia</span>
+        <span class="login-logo-sub">A enciclopédia livre</span>
+      </div>
+    </a>
+
+    <h1 class="login-title">Bem-vindo de volta</h1>
+    <p class="login-subtitle">Entre na sua conta para contribuir com artigos, discussões e muito mais.</p>
+
+    <form id="login-form" novalidate aria-label="Formulário de login">
+
+      <div class="form-field">
+        <label for="username">Nome de usuário ou e-mail</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="seu.usuario@exemplo.com"
+          autocomplete="username"
+          aria-required="true"
+          aria-describedby="username-hint"
+        >
+        <span id="username-hint" class="sr-only">Digite seu nome de usuário ou endereço de e-mail cadastrado</span>
+      </div>
+
+      <div class="form-field">
+        <label for="password">Senha</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          autocomplete="current-password"
+          aria-required="true"
+        >
+      </div>
+
+      <div class="form-options">
+        <label class="checkbox-label">
+          <input type="checkbox" name="remember" id="remember-me">
+          Manter conectado
+        </label>
+        <a href="#" class="forgot-link" aria-label="Recuperar senha esquecida">Esqueci a senha</a>
+      </div>
+
+      <button type="submit" class="btn-primary" id="submit-btn">Entrar</button>
+    </form>
+
+    <div class="login-divider" aria-hidden="true"><span>ou continue com</span></div>
+
+    <a href="#" class="btn-secondary" role="button" aria-label="Entrar com conta Wikimedia">
+      <span aria-hidden="true">🌐</span> Entrar com Wikimedia
+    </a>
+    <a href="#" class="btn-secondary" role="button" aria-label="Entrar com conta Google">
+      <span aria-hidden="true">🔑</span> Entrar com Google
+    </a>
+
+    <p class="login-footer-text">
+      Ainda não tem conta? <a href="#">Criar conta gratuita</a>
+    </p>
+    <p class="login-footer-text">
+      <a href="#">Editar sem conta</a>
+    </p>
+
+    <div class="login-notice" role="note">
+      <strong>🔒 Privacidade:</strong> A Wikipedia não vende seus dados e nunca exibirá anúncios. Ao criar uma conta, você concorda com nossa <a href="#">Política de Privacidade</a> e <a href="#">Termos de Uso</a>.
+    </div>
+
+  </div>
+</div>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-logo" aria-hidden="true">W</div>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <ul role="list">
+        <li><a href="#">Política de privacidade</a></li>
+        <li><a href="#">Sobre a Wikipedia</a></li>
+        <li><a href="#">Avisos gerais</a></li>
+        <li><a href="#">Código de conduta</a></li>
+        <li><a href="#">Programadores</a></li>
+      </ul>
+    </nav>
+    <p class="footer-copy">O texto está disponível sob a <a href="#" rel="license">Licença Creative Commons Atribuição-CompartilhaIgual 4.0</a>.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('login-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value;
+
+    if (!username || !password) {
+      btn.textContent = '⚠ Preencha todos os campos';
+      btn.style.backgroundColor = 'var(--accent-warm)';
+      setTimeout(() => {
+        btn.textContent = 'Entrar';
+        btn.style.backgroundColor = '';
+      }, 2500);
+      return;
+    }
+
+    btn.textContent = 'Entrando…';
+    btn.disabled = true;
+    setTimeout(() => {
+      window.location.href = 'index.html';
+    }, 1200);
+  });
+</script>
+
+</body>
+</html>
